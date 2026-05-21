@@ -1,0 +1,15 @@
+Sample prediction — Facial Expression Recognition
+=================================================
+
+Source notebook cell: "7. Making Predictions on New Images"
+
+Test image path:
+  test/happy/PrivateTest_89947622.jpg
+
+Console output:
+  Predicting emotion for: /content/test/happy/PrivateTest_89947622.jpg
+  Predicted Emotion: happy
+
+Result: The model classified a held-out "happy" test image as **happy**.
+
+Visual output saved as: output/sample_prediction.jpg

@@ -1,0 +1,42 @@
+Facial Expression Recognition — Training Summary
+================================================
+Dataset: FER-2013 (Kaggle: msambare/fer2013)
+Classes: angry, disgust, fear, happy, neutral, sad, surprise
+Image size: 48x48 grayscale
+Model: Convolutional Neural Network (Keras Sequential)
+Optimizer: Adam | Loss: categorical_crossentropy
+
+Training configuration
+----------------------
+- ModelCheckpoint: save best on val_accuracy -> facial_expression_model.keras
+- EarlyStopping: patience=10 (monitor val_accuracy)
+- ReduceLROnPlateau: factor=0.2, patience=5
+- Epochs configured: 50 (completed in notebook run)
+
+Validation accuracy milestones
+------------------------------
+Epoch  1: 25.31%
+Epoch 11: 44.32%
+Epoch 19: 49.37%
+Epoch 25: 52.22%
+Epoch 33: 54.05%
+Epoch 43: 54.84%
+Epoch 49: 55.51%
+Epoch 50: 55.62%  <- best saved model (final epoch improvement)
+
+Final epoch (50) metrics (from notebook log)
+--------------------------------------------
+- val_accuracy: 0.5562 (~55.6%)
+- Model file: facial_expression_model.keras
+
+Sample inference (from notebook)
+--------------------------------
+Image: test/happy/PrivateTest_89947622.jpg
+Predicted Emotion: happy
+
+Notes for demonstration video
+-----------------------------
+1. Show Kaggle download and train/test folder structure.
+2. Show model.summary() and training progress.
+3. Show training_curves.jpg (accuracy/loss plots — included in output/).
+4. Run prediction on a test image and show labeled result.

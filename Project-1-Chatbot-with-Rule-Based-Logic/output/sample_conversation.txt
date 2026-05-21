@@ -1,0 +1,22 @@
+Chatbot: Hi! I'm a simple chatbot. Type 'bye' to exit.
+
+You: hello
+Chatbot: Hello there! How can I help you today?
+
+You: what is your name
+Chatbot: I am a simple rule-based chatbot created to assist you.
+
+You: what can you do
+Chatbot: I can greet you, tell you my name, say goodbye, and respond to a few other simple questions. Try asking me 'Hello' or 'Who created you?'.
+
+You: who created you
+Chatbot: I was created by a developer using Python.
+
+You: what is 2+2
+Chatbot: 2 + 2 equals 4.
+
+You: thank you
+Chatbot: You're welcome! Is there anything else I can help with?
+
+You: bye
+Chatbot: Goodbye!

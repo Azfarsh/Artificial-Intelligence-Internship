@@ -1,0 +1,22 @@
+# Secrets
+kaggle.json
+.env
+
+# Datasets and large artifacts
+fer2013.zip
+train/
+test/
+*.zip
+
+# Model weights (optional — remove line if you want to commit the model)
+facial_expression_model.keras
+*.h5
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
